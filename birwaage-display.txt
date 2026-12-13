@@ -1,0 +1,38 @@
+1.7.0
+13.12.2026
+Spion mit geheimen
+Rollen und Gruppentipp
+Ziel und Punkte erst
+nach der Abstimmung
+Runden wählbar ab 3,
+voreingestellt sind 7
+Wiegen mit 10 Runden
+oder Endlosspiel
+Genauigkeit als Grafik
+in Spielerfarben
+Darts mit Balken und
+BIR-Bot im Showdown
+Spiel nach Stromausfall
+ab Rundenstart fortsetzen
+Versuch rückgängig oder
+Zug neu starten
+Kalibrieren und QR-Code
+im Spielmenü
+BIR-Net mit Anleitung
+und passenden Regeln
+Spielverlauf und Zahl
+der Zuschauer
+WLAN endet 10 Minuten
+nach letztem Zuschauer
+16 Designs mit Vorschau
+auf LCD und BIR-Net
+LCD dimmt nach 1 Minute
+auf halbe Helligkeit
+Weniger Schreibzugriffe
+bei Einstellungen
+Update-Hinweis mit
+Changelog und Auslassen
+Update suchen 3 Sekunden
+für manuelle Auswahl
+Nur passende Versionen
+ab 1.7.0 für Hardware 1

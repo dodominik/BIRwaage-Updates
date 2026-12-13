@@ -1,9 +1,23 @@
 ## 1.7.0 · 13. Dezember 2026
 
-- Der neue Spielmodus Spion, die BIR-Net-Anleitung und die spielabhängigen Regeln eröffnen die Versionsreihe 1.7.x.
-- Funktionsgleich mit 1.6.48. Versionsanzeige, Update-Kennung und Changelog wurden angepasst.
+- Zusammengeführte Ausgabe. Wer die frühere 1.7.0 installiert hat, kann diese Fassung über espota einspielen. Die automatische Suche meldet nur höhere Versionen.
 
-## 1.6.48 · 13. Dezember 2026
+- Spielstand beim Start und an Rundengrenzen. Nach Stromausfall lässt sich die unterbrochene Runde von vorn spielen. Die letzte Messung kann innerhalb einer Runde zurückgenommen werden. „Neustart Runde“ entfernt den gesamten laufenden Zug aus der Wertung.
+- Spielmenü mit vier Aktionen pro Seite. Seite 1 enthält Überspringen, Rückgängig, Neustart Runde und BIR-Net QR-Code. Seite 2 enthält Spielerwechsel, Kalibrieren, Protokoll und Beenden. Unten stehen Zurück, Nächste Seite und Vorherige Seite. In den Einstellungen steht der QR-Code vor Ton. Auf LCD und beiden OLEDs sichtbar.
+- Wiegen startet mit zehn Runden und bietet Endlos sowie ein Diagramm der mittleren Abweichung. Spion startet mit sieben Runden, mindestens drei. Erst nach der Abstimmung erscheinen Ziel, Mengen, Rollen und Punkte.
+- Darts zeigt Fortschrittsbalken. Showdown mit animiertem BIR-Bot und Startsignal auf der Waage sowie Ankündigung im BIR-Net.
+- BIR-Net zeigt die letzten 120 Messungen der laufenden Sitzung und zählt aktive IP-Adressen. WLAN endet zehn Minuten nach Aktivierung oder nach dem letzten Zuschauer. Standby hat Vorrang. Das LCD dimmt nach einer Minute auf die halbe eingestellte Helligkeit. Weiß entfällt als Design.
+- Manuelle Installation erst nach Bestätigung. Mindestversion für Generation 1 ist 1.7.0. Der Update-Hinweis zeigt den Changelog der angebotenen Version. Dort steht „Version überspringen“ neben „Zurück“.
+- WLAN speichert nur belegte Profile bei Änderungen. Bestenlisten werden getrennt gespeichert. Vor einem Downgrade auf 1.7.0 werden die alten Speicherformate wiederhergestellt.
+
+- Manuelle Firmwareauswahl: „Voriges“ zeigt niedrigere, „Nächstes“ höhere Versionen. An den Listenenden stoppt die Auswahl.
+- Über BIRwaage zeigt die Hardwaregeneration. Drei Sekunden auf „Update suchen“ öffnen die manuelle Wahl kompatibler GitHub-Releases für Upgrades und Downgrades.
+- Automatische Hinweise können eine Firmwareversion dauerhaft überspringen. Die kurze manuelle Suche bleibt möglich.
+- Versionsprüfung für GitHub- und espota-Updates sowie neue Update-Anleitung in BIR-Net.
+
+- LCD-, OLED- und LED-Helligkeit, Ton einschließlich Stummschaltung, Display- und Standby-Timeout sowie Aussehen werden erst beim Verlassen des jeweiligen Menüs gespeichert. Unveränderte Werte lösen keinen Schreibvorgang aus.
+
+- Einstellungen → Aussehen bietet 16 Farbschemata mit Live-Vorschau auf LCD und BIR-Net. „Voriges“ und „Nächstes“ blättern im Kreis. Die Auswahl wird beim Verlassen gespeichert. Das bisherige Grün heißt „Bambus“ und bleibt die Voreinstellung. Spieler-, Ergebnis- und Warnfarben behalten ihre Bedeutung.
 
 - Wiegen zeigt Spielmodus und Runde auf LCD und beiden OLEDs. Das aktuelle Gewicht bleibt sichtbar.
 - BIR-Net bietet eine aufklappbare Anleitung und zeigt im Regel-Tab die Regeln und Punkte des aktiven Spiels.
