@@ -1,0 +1,8 @@
+1.7.6
+13.12.2026
+WLAN und BIR-Net mit
+gleichen Tastenfarben.
+QR-Codes mit Titel.
+Nach dem zweiten Code
+geht es zurück ins
+vorherige Menü.
