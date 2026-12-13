@@ -1,0 +1,8 @@
+1.7.4
+13.12.2026
+Pop-ups verdecken das
+Menü vollständig.
+Kopfzeile bleibt da.
+Update-Hinweis mit
+drei gleich großen
+Tasten unten.
