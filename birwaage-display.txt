@@ -1,0 +1,14 @@
+1.7.1
+13.12.2026
+Spielmenü mit Beenden
+auf beiden Seiten
+Diagnose und einfachere
+Seitennavigation
+Rundenzahl beschriftet,
+OLED ohne Akkuanzeige
+Zusammenfassung jetzt
+auch im BIR-Net
+Statistik gekürzt,
+Mittelwert korrigiert
+WLAN vor Ton, passende
+Titel im Einstellmenü
