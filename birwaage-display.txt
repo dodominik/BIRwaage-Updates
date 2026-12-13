@@ -1,0 +1,8 @@
+1.7.8
+13.12.2026
+BIR-Bot öffnet nach
+dem Standby den
+Vorhang jetzt in
+1,5 Sekunden.
+
+
