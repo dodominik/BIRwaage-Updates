@@ -1,0 +1,8 @@
+1.7.5
+13.12.2026
+BIR-Bot begrüßt dich
+beim Einschalten für
+drei Sekunden.
+Beim Aufwecken zieht
+er die Ansicht in
+einer Sekunde auf.
