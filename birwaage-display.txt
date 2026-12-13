@@ -1,0 +1,14 @@
+1.7.3
+13.12.2026
+Spielvorbereitung im
+Spielmenü-Raster
+Normal, Random, Fair
+Größerer Spielmodus
+Stumm rechts unten
+Einheitliche Schrift
+QR für WLAN und Seite
+WLAN teilen auf Wunsch
+Hotspot-Anmeldung
+mit Seitenlink
+WLAN-Name größer
+BIR-Net kompakter
