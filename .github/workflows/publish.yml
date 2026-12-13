@@ -1,0 +1,25 @@
+name: BIRwaage-Firmware veröffentlichen
+on:
+  push:
+    branches:
+      - 'release-input/*'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prüfen und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mapfile -t manifest < birwaage-v2-update.txt
+          version=${manifest[0]}
+          sha=${manifest[1]}
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$GITHUB_REF_NAME" == "release-input/$version" ]]
+          [[ "$sha" =~ ^[0-9a-f]{64}$ ]]
+          printf '%s  %s\n' "$sha" birwaage-v2-ota.bin | sha256sum --check
+          gh release create "v$version" birwaage-v2-ota.bin birwaage-v2-update.txt --repo "$GITHUB_REPOSITORY" --target main --title "BIRwaage $version" --notes-file Release-Notes.md --latest
