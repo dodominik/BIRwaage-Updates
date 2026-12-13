@@ -1,0 +1,14 @@
+1.7.2
+13.12.2026
+Update mit drei Tasten
+und kompakter FW-Liste
+BIR-Net mit WLAN-Code
+und Anmeldeseite
+WLAN im Spielmenü,
+Ton heißt Lautstärke
+OLED mit Akku, ohne
+WLAN und BIR-Net
+Mehr Platz für Namen
+und LCD-Kopfzeile
+Vier Spieler: nur 1/6
+ohne Spion
