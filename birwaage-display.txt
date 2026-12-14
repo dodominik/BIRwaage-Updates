@@ -1,0 +1,20 @@
+1.9.0
+14.12.2026
+Ruhigere Messungen
+Kalibrierqualität
+Drift und Akkuverlauf
+Überlast verworfen
+Touch und Spieltöne
+getrennt einstellbar
+Spieler bleiben bis
+zum Ausschalten
+Zwischenstand, Zeit
+und Abweichung
+Darts mit Balken und
+verdecktem Showdown
+BIR-Bot zum Ende
+und bei null Spionen
+WLAN und BIR-Net
+sparsamer im Betrieb
+Weniger Neuzeichnen
+im Leerlauf
