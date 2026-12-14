@@ -1,0 +1,14 @@
+1.8.0
+14.12.2026
+Messwerte geprüft
+HX711-Neustart bei
+fehlenden Daten
+Zweiter Spielstand
+Speicherdiagnose
+RAM, PSRAM und NVS
+Signierte Updates
+über GitHub
+Startprüfung mit
+Rollback-Hinweis
+USB oder zwei Balken
+für die Installation
