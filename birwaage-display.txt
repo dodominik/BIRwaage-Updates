@@ -1,0 +1,14 @@
+1.9.1
+14.12.2026
+Spielmenü neu sortiert
+QR-Code auf Seite 1
+Spielzeit nur im
+Zwischenstand und
+am Spielende
+Diagnose auf Seite 3
+Touch und Spieltöne
+jeweils 0 bis 100 %
+Pin nur in Diagnose
+unter WLAN
+CPU-Takt je nach
+Aufgabe und Funk
