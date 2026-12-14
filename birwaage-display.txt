@@ -1,0 +1,8 @@
+1.10.1
+14.12.2026
+QR-Codes beliebig
+oft wechseln.
+Tippen auf QR-Code
+schließt die Ansicht.
+Größere Überschrift.
+
