@@ -1,0 +1,8 @@
+1.9.2
+14.12.2026
+WLAN-Menü
+BIR-Net einschalten
+und
+BIR-Net ausschalten
+als Tastenbeschriftung
+
