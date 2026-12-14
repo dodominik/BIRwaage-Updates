@@ -1,0 +1,8 @@
+1.10.0
+14.12.2026
+BIR-Bot zeigt den
+Downloadfortschritt.
+Einheitliche Schrift
+auf LCD, OLED und
+im BIR-Net.
+
