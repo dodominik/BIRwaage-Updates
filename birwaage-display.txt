@@ -1,0 +1,14 @@
+1.10.2
+15.12.2026
+BIR-Bot mit Glaskrug
+und klarerer Waage
+in allen Animationen.
+Bei Startprüfung
+arbeitet er mit einem
+von drei Werkzeugen.
+Menütasten einheitlich
+und besser lesbar.
+Darts-Fortschritt
+nun unten am OLED.
+
+
