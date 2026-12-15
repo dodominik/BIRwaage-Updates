@@ -1,0 +1,14 @@
+1.10.4
+16.12.2026
+- Fünf zufällige BIR-Bot-Starts:
+Feierabendschluck, Prost,
+Anzapfen, Kraftprobe, Raketenfahrt.
+- Darts: Zahl und Balken in Spielerfarbe,
+mit BIR-Bot am Balken.
+Auf OLED bleibt ein dünner Strich.
+- Weihnachtsmodus: 5 Tipps in 5 s
+auf den leeren Teller im Hauptmenü.
+Leichter Schneefall auf allen Displays.
+- Erschütterungen früher erkannt.
+- Mehr Abstand bei der Update-Anzeige.
+- Lange Changelog-Punkte sauber umgebrochen.
