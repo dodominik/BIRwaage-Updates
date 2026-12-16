@@ -1,0 +1,14 @@
+1.10.5
+16.12.2026
+- Kopfzeile etwas kräftiger.
+- Erschütterungen schneller erkannt.
+- Die Diagnose zeigt den QMI8658-Status.
+- Wägezelle und QMI8658 erkennen
+gemeinsam die fünf kurzen Tipps
+für den Weihnachtsmodus.
+- BIR-Bot winkt mit Weihnachtsmütze.
+Sie sitzt oben auf dem Glasrand.
+- Darts: mehr Abstand zur Zeile
+mit dem Limit pro Zug.
+- Identische Schriftbilder teilen
+sich Speicher.
