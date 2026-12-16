@@ -1,0 +1,8 @@
+1.10.7
+16.12.2026
+- Im USB-Standby füllt sich das
+Akkusymbol von null bis vier Balken.
+Bei Voll geladen bleiben vier sichtbar.
+- Die Akku-Diagnose zeigt den
+Rohpegel von CHG_DET an GPIO18.
+
