@@ -1,0 +1,8 @@
+1.10.6
+16.12.2026
+- Im USB-Standby füllt sich das
+Akkusymbol von null bis drei Balken.
+- Nach Ende des Ladesignals bleibt
+Voll geladen bis USB abgezogen wird.
+- Akku fast voll bei stabil hoher
+Spannung nach dem Abziehen.
