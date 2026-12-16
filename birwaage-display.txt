@@ -1,0 +1,8 @@
+1.10.8
+16.12.2026
+- Temporäres CHG_DET-Protokoll.
+Beide Pegelwechsel im Ereignislog,
+auch im USB-Standby.
+Zähler in der Akku-Diagnose.
+Flash-Sicherung gebündelt.
+
