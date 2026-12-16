@@ -1,0 +1,8 @@
+1.10.9
+16.12.2026
+- OLED-Akkurahmen korrigiert.
+- OLED-Helligkeit ab 5 Prozent.
+- Weihnachtsmodus ab Einschalten.
+- Der QMI8658 erkennt Erschütterungen
+während der Stabilisierung.
+- Spielmessung toleriert einzelne Ausreißer.
