@@ -1,0 +1,14 @@
+1.10.10
+17.12.2026
+- Ereignislog mit Uhrzeit.
+Ohne Uhrzeit zählt die Laufzeit.
+- Ladebeginn, Ladeende und fertig
+stehen auch im USB-Standby im Log.
+- Changelog mit einheitlicher Schrift.
+- Touch hebt die LCD-Dimmung auf.
+- USB-Erkennung im Standby entprellt.
+
+
+
+
+
