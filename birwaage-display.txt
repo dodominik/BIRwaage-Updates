@@ -1,0 +1,8 @@
+1.10.11
+19.12.2026
+- Kurze Messpause bei leichten Stößen.
+- Pop-up erst bei stärkerer Erschütterung.
+
+
+
+
