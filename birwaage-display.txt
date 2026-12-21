@@ -1,0 +1,44 @@
+1.11.4
+22.12.2026
+- Spielerfarben am Ring wie zuvor. Trefferfarben bleiben satt.
+- Meerjungfraumann steht auf dem OLED in zwei Zeilen.
+- LED-Ring und OLEDs im Menü: Aus nach 30 Sekunden, an ab 50 g.
+- LCD dimmt nach 30 Sekunden auf die halbe Helligkeit.
+- Klarere OLED-Ziffern und angepasste Batteriesymbole.
+
+- Satteres Rot und Grün am LED-Ring.
+- Zu lange einteilige Namen aus der Auswahl entfernt.
+
+
+
+
+- Einheitliche OLED-Schrift beim Wiegen, bei Darts und Spion.
+- Sehr lange Namen passen sich dem Platz an.
+
+
+
+
+- Lange Spielernamen werden mit Seitenabstand größer gesetzt.
+- OLED: Trinkbereich und Aufforderung stehen in der Hinweiszeile.
+
+
+
+
+- Bestenlisten zeigen die volle Statistik des letzten Spiels.
+- Wiegen entscheidet einen Gleichstand im Showdown.
+- LCD-QR-Codes haben dieselbe Größe.
+
+
+
+- Neu angeordnete Rekordtastatur.
+- Neuer BIR-Bot im Update-Hinweis.
+- Angepasste Ergebnisfarben für Anzeige und LED-Ring.
+
+
+
+- Option für einen künftigen Spielmodus.
+- Weniger sichtbare Erschütterungswarnungen.
+- LED-Ring und Displays lassen sich getrennt wecken.
+
+
+
