@@ -1,0 +1,20 @@
+1.11.0
+21.12.2026
+- Bestenlisten zeigen die volle Statistik des letzten Spiels.
+- Wiegen entscheidet einen Gleichstand im Showdown.
+- LCD-QR-Codes haben dieselbe Größe.
+
+
+
+- Neu angeordnete Rekordtastatur.
+- Neuer BIR-Bot im Update-Hinweis.
+- Angepasste Ergebnisfarben für Anzeige und LED-Ring.
+
+
+
+- Option für einen künftigen Spielmodus.
+- Weniger sichtbare Erschütterungswarnungen.
+- LED-Ring und Displays lassen sich getrennt wecken.
+
+
+
