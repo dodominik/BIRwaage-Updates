@@ -1,0 +1,32 @@
+1.11.2
+21.12.2026
+- Einheitliche OLED-Schrift beim Wiegen, bei Darts und Spion.
+- Sehr lange Namen passen sich dem Platz an.
+
+
+
+
+- Lange Spielernamen werden mit Seitenabstand größer gesetzt.
+- OLED: Trinkbereich und Aufforderung stehen in der Hinweiszeile.
+
+
+
+
+- Bestenlisten zeigen die volle Statistik des letzten Spiels.
+- Wiegen entscheidet einen Gleichstand im Showdown.
+- LCD-QR-Codes haben dieselbe Größe.
+
+
+
+- Neu angeordnete Rekordtastatur.
+- Neuer BIR-Bot im Update-Hinweis.
+- Angepasste Ergebnisfarben für Anzeige und LED-Ring.
+
+
+
+- Option für einen künftigen Spielmodus.
+- Weniger sichtbare Erschütterungswarnungen.
+- LED-Ring und Displays lassen sich getrennt wecken.
+
+
+
