@@ -1,0 +1,116 @@
+1.12.8
+25.12.2026
+- BIR-Net: Kompakte Kopfzeile und größere Texte.
+- Drei BIR-Gebote mit neuem § 3.
+
+
+
+
+- Darts-Volltrefferserien zählen jetzt zur Bestenliste.
+
+
+
+
+
+- Neues Getränk ersetzt Neues Glas.
+- Abheben bei kleinem Taraversatz sicherer erkannt.
+- Darts-Kreisel mit Abstand zum Fortschritt. Helle Balken in Eisblau.
+
+
+
+- Doppelt auf einen Namen tippen: vorherigen Namen wieder anzeigen.
+- Spion: Bei vier Spielern immer ein Spion. Jeder kann anfangen.
+- BIR-Net: Namen größer, kompaktere Kopfzeile und vier Hausregeln.
+
+
+
+- Live-Gewicht bleibt beim Stabilisieren sichtbar.
+- Start- und Endgewicht werden schneller übernommen.
+- Darts: Exakte Restmenge zählt auch über dem Zuglimit.
+
+
+
+- Getränk auch bei kleinem Nullpunktversatz zuverlässig abheben.
+- Kürzere Zusatzruhe beim Wiegen, Darts-Lauflicht höher.
+- Vorzeitig abgehobenes Getränk zum erneuten Messen anfordern.
+
+
+
+- Start- und Aufwachanimation per Tipp überspringen.
+- Touchsignale nur bei Tasten: einmal gültig, zweimal ungültig.
+
+
+
+
+- Freie Touchflächen bleiben stumm.
+
+
+
+
+
+- Messruhe bei Bewegung dynamisch um bis zu 2 Sekunden verlängert.
+- Ein kurzer Touchton. Doppelton nur bei ungültigen Tasten.
+- Wiegen und Darts ab zwei Spielern.
+- Volle Namensgröße in der Statistik. Balken bleiben bei Darts.
+- BIR-Net mit zentriertem Titel und größerer Anzeige.
+
+- Unruhige Getränke müssen 1,5 Sekunden länger ruhig sein.
+- Wiegen: Volltreffer im Neuversuch 5 Punkte, Serie 15, Überspringen -2.
+- BIR-Net: neue Live-Ansicht, Punkteliste und Showdown-Auflösung.
+
+
+
+- LCD dimmt nach 30 Sekunden auf 10 %.
+- Trennlinie am LCD-Akkusymbol.
+- WLAN ohne BIR-Net: 15 Minuten. Standby erhält die Restzeit.
+
+
+
+- Runde ab dem ersten Spieler neu starten, mit Bestätigung.
+- Doppelsignal bei ungültigen Touch-Eingaben.
+- Siegesanimation per Tipp überspringen.
+- Statistikbalken rechts mit mehr Platz für lange Namen.
+
+
+- Spielerfarben am Ring wie zuvor. Trefferfarben bleiben satt.
+- Meerjungfraumann steht auf dem OLED in zwei Zeilen.
+- LED-Ring und OLEDs im Menü: Aus nach 30 Sekunden, an ab 50 g.
+- LCD dimmt nach 30 Sekunden auf die halbe Helligkeit.
+- Klarere OLED-Ziffern und angepasste Batteriesymbole.
+
+- Satteres Rot und Grün am LED-Ring.
+- Zu lange einteilige Namen aus der Auswahl entfernt.
+
+
+
+
+- Einheitliche OLED-Schrift beim Wiegen, bei Darts und Spion.
+- Sehr lange Namen passen sich dem Platz an.
+
+
+
+
+- Lange Spielernamen werden mit Seitenabstand größer gesetzt.
+- OLED: Trinkbereich und Aufforderung stehen in der Hinweiszeile.
+
+
+
+
+- Bestenlisten zeigen die volle Statistik des letzten Spiels.
+- Wiegen entscheidet einen Gleichstand im Showdown.
+- LCD-QR-Codes haben dieselbe Größe.
+
+
+
+- Neu angeordnete Rekordtastatur.
+- Neuer BIR-Bot im Update-Hinweis.
+- Angepasste Ergebnisfarben für Anzeige und LED-Ring.
+
+
+
+- Option für einen künftigen Spielmodus.
+- Weniger sichtbare Erschütterungswarnungen.
+- LED-Ring und Displays lassen sich getrennt wecken.
+
+
+
