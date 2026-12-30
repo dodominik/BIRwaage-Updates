@@ -1,0 +1,28 @@
+name: BIRwaage-Firmware veröffentlichen
+on:
+  push:
+    branches:
+      - 'release-input/*'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prüfen und veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mapfile -t manifest < birwaage-v2-update.txt
+          version=${manifest[0]}
+          sha=${manifest[1]}
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$GITHUB_REF_NAME" == "release-input/$version" ]]
+          [[ "$sha" =~ ^[0-9a-f]{64}$ ]]
+          printf '%s  %s\n' "$sha" birwaage-v2-ota.bin | sha256sum --check
+          usb="BIRwaage_firmware_USB_${version}.bin"
+          [[ $(stat -c '%s' "$usb") == 16777216 ]]
+          cmp <(dd if="$usb" bs=65536 skip=1 status=none | head -c "$(stat -c '%s' birwaage-v2-ota.bin)") birwaage-v2-ota.bin
+          gh release create "v$version" birwaage-v2-ota.bin "$usb" birwaage-v2-ota.sig birwaage-v2-update.txt birwaage-display.txt birwaage-versions.txt --repo "$GITHUB_REPOSITORY" --target main --title "BIRwaage $version" --notes-file Release-Notes.md --latest
